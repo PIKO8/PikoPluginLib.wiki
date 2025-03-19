@@ -1,0 +1,17 @@
+#+BEGIN_TABS
+#+TAB: Java
+#+BEGIN_SRC java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+    }
+}
+#+END_SRC
+
+#+TAB: Kotlin
+#+BEGIN_SRC kotlin
+fun main() {
+    println("Hello, Kotlin!")
+}
+#+END_SRC
+#+END_TABS
